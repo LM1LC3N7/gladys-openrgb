@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of OpenRGB (with its trademark notice)
@@ -27,6 +29,7 @@ the notes of the version's GitHub Release.
 - First version: the controllers of an OpenRGB SDK server as lights (on / off,
   color, effect mode), the OpenRGB profiles, the connection test.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-openrgb/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-openrgb/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-openrgb/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-openrgb/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-openrgb/releases/tag/v0.1.1
