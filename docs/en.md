@@ -9,6 +9,8 @@ local network: no account, no cloud.
 > server (as the openrgb-sdk library reads it). Tell us on the forum how it
 > goes. Not affiliated with OpenRGB.
 
+OpenRGB and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenRGB.
+
 ## What you get
 
 One device per controller OpenRGB sees, with:

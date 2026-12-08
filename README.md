@@ -18,6 +18,8 @@ Never tested with a real device. Not affiliated with OpenRGB.
 
 User guide: [English](docs/en.md) · [Français](docs/fr.md).
 
+OpenRGB and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenRGB.
+
 ## Development
 
 ```bash

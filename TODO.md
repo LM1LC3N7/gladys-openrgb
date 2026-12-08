@@ -27,6 +27,8 @@ real OpenRGB (no package for Debian 13 on the VM, no RGB hardware).
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (white webp converted to png, dark card) from the header of https://openrgb.org/; no brand or legal page (open source project, GPL-2.0); the footer only reads "© OpenRGB", no legal holder, so the generic "their respective owner" notice is used.
+
 - **Version 0.1.0, set by hand once** in `package.json`, `package-lock.json`,
   the manifest `version` and the `docker_image` tag; every later version comes
   from Actions > Release.

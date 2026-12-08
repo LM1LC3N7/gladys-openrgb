@@ -9,6 +9,8 @@ sur votre réseau local : sans compte, sans cloud.
 > serveur SDK d’OpenRGB (tel que le lit la bibliothèque openrgb-sdk). Dites-nous
 > sur le forum comment ça se passe. Sans lien avec OpenRGB.
 
+OpenRGB et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec OpenRGB ni approuvée par OpenRGB.
+
 ## Ce que vous obtenez
 
 Un appareil par contrôleur qu’OpenRGB voit, avec :
